@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "codveda-task-1-simple-calculator"
+package-mode = false
+version = "0"
+description = "Codveda Task 1 Simple Calculator"
+authors = ["Diogo Bastos <bmnetto.diogo@gmail.com>"]
+
+[tool.poetry-version-plugin]
+source = ".version"
+
+[tool.poetry.dependencies]
+fastapi = {extras = ["all"], version = "^0.115.12"}
+python = "^3.12"
