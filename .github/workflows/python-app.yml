@@ -26,7 +26,7 @@ jobs:
         python -m unittest discover -s app/tests -p "test_*.py"
 
 
-  build Docker:
+  Docker:
     needs: build
     uses: ./.github/workflows/Docker.yml
     secrets: inherit
