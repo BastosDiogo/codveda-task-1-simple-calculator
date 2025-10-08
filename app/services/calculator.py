@@ -1,5 +1,6 @@
 from decimal import Decimal
-from services.logger import logging
+import logging
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 
 
 class Calculator():
@@ -32,4 +33,4 @@ class Calculator():
             logging.warning(message)
             return {'ERRO': message}
 
-        return {'success': (self.number_1 - self.number_2)}
+        return {'success': (self.number_1 / self.number_2)}
